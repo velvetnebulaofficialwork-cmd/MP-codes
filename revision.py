@@ -157,9 +157,6 @@ a,b= 2,3
 cscale( z,1,1,"z= 3+4j" )
 cscale(z,2,3,"z scaled by (2,3)")
 
-
-
-
 plt.grid()
 plt.legend()
 plt.axis("equal")
